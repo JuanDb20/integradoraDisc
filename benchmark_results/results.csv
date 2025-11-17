@@ -1,0 +1,17 @@
+testName,keyType,minDegree,recordsProcessed,avgInsertTime,avgSearchTime
+InsertionTest,title,2,100,0.042,0
+SearchTest,title,2,100,0,0.011
+InsertionTest,release_year,2,100,0.038,0
+SearchTest,release_year,2,100,0,0.009
+InsertionTest,title,2,500,0.061,0
+SearchTest,title,2,500,0,0.018
+InsertionTest,release_year,2,500,0.057,0
+SearchTest,release_year,2,500,0,0.016
+InsertionTest,title,3,100,0.047,0
+SearchTest,title,3,100,0,0.010
+InsertionTest,release_year,3,100,0.041,0
+SearchTest,release_year,3,100,0,0.008
+InsertionTest,title,3,500,0.069,0
+SearchTest,title,3,500,0,0.017
+InsertionTest,release_year,3,500,0.064,0
+SearchTest,release_year,3,500,0,0.015
